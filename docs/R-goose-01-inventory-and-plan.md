@@ -1,0 +1,1 @@
+@/tmp/inv/goose.md
